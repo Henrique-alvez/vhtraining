@@ -1,0 +1,104 @@
+/* ==========================================================================
+   BENEFITS STRIP (FAIXA DE BENEFÍCIOS)
+   ========================================================================== */
+
+.benefits-section {
+  position: relative;
+  z-index: 10;
+  padding: 0;
+  background: #080a0e;
+  border-top: 1px solid rgba(8, 107, 255, 0.3);
+  border-bottom: 1px solid rgba(8, 107, 255, 0.3);
+  box-shadow: 0 0 35px rgba(8, 107, 255, 0.15);
+}
+
+.benefits-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 1.75rem 1rem;
+  position: relative;
+  transition: all var(--transition-normal);
+  cursor: default;
+}
+
+/* Divider between items */
+.benefit-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 25%;
+  height: 50%;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, rgba(8, 107, 255, 0.4), transparent);
+}
+
+/* Hover glow effect */
+.benefit-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(8, 107, 255, 0.18) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+  pointer-events: none;
+}
+
+.benefit-item:hover::before {
+  opacity: 1;
+}
+
+.benefit-item:hover {
+  background: rgba(8, 107, 255, 0.05);
+}
+
+.benefit-icon-box {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  color: var(--color-blue-cyan);
+  transition: all var(--transition-normal);
+  position: relative;
+  filter: drop-shadow(0 0 10px rgba(8, 107, 255, 0.5));
+}
+
+.benefit-icon-box svg {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+  transition: transform var(--transition-normal);
+}
+
+.benefit-item:hover .benefit-icon-box {
+  color: #FFFFFF;
+  filter: drop-shadow(0 0 16px rgba(0, 210, 255, 0.9));
+}
+
+.benefit-item:hover .benefit-icon-box svg {
+  transform: scale(1.15) rotate(3deg);
+}
+
+.benefit-label {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #FFFFFF;
+  text-transform: capitalize;
+  transition: color var(--transition-fast);
+}
+
+.benefit-item:hover .benefit-label {
+  color: var(--color-blue-cyan);
+  text-shadow: 0 0 12px rgba(8, 107, 255, 0.6);
+}

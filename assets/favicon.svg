@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="favBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="60%" stop-color="#086BFF" />
+      <stop offset="100%" stop-color="#003BB5" />
+    </linearGradient>
+    <linearGradient id="favSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <filter id="favGlow">
+      <feGaussianBlur stdDeviation="1.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#050505" stroke="#171717" stroke-width="1.5"/>
+  <g transform="translate(-13, 3) scale(0.95)">
+    <path d="M 22 34 C 22 22, 65 14, 82 22 C 90 26, 92 31, 88 37" 
+          fill="none" stroke="url(#favBlue)" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    <polygon points="26,16 38,16 47,42 57,16 69,16 53,52 41,52" 
+             fill="url(#favBlue)" filter="url(#favGlow)" />
+    <polygon points="56,16 67,16 63,30 75,30 79,16 90,16 80,52 69,52 73,38 61,38 57,52 46,52" 
+             fill="url(#favSilver)" />
+    <path d="M 68 44 C 50 48, 28 45, 20 38 C 16 34, 18 28, 32 23" 
+          fill="none" stroke="#00F0FF" stroke-width="3.5" stroke-linecap="round" filter="url(#favGlow)"/>
+  </g>
+</svg>

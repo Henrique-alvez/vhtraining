@@ -1,0 +1,124 @@
+/* ==========================================================================
+   ADVANCED ANIMATIONS & CINEMATIC EFFECTS
+   ========================================================================== */
+
+/* Neon Text Pulse */
+@keyframes neonPulse {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(8, 107, 255, 0.8), 0 0 25px rgba(0, 210, 255, 0.5);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(8, 107, 255, 1), 0 0 45px rgba(0, 210, 255, 0.8);
+  }
+}
+
+.anim-neon-pulse {
+  animation: neonPulse 3s infinite ease-in-out;
+}
+
+/* Border Glow Scanline */
+@keyframes borderScan {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.border-glow-animated {
+  background: linear-gradient(90deg, #086BFF, #00D2FF, #003BB5, #086BFF);
+  background-size: 300% 300%;
+  animation: borderScan 6s ease infinite;
+}
+
+/* Float Animation */
+@keyframes subtleFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.anim-float {
+  animation: subtleFloat 5s ease-in-out infinite;
+}
+
+/* Football Rotation Simulation */
+@keyframes ballSpin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.05); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+.anim-ball-rotate {
+  animation: ballSpin 18s linear infinite;
+}
+
+/* Speed Blur Streak */
+@keyframes speedStreak {
+  0% { transform: translateX(-150%) skewX(-20deg); opacity: 0; }
+  30% { opacity: 0.8; }
+  70% { opacity: 0.8; }
+  100% { transform: translateX(250%) skewX(-20deg); opacity: 0; }
+}
+
+.speed-streak-fx {
+  position: absolute;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00D2FF, #086BFF, transparent);
+  box-shadow: 0 0 15px #00D2FF;
+  animation: speedStreak 5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  pointer-events: none;
+}
+
+/* Stats Counter Pill */
+.stats-counter-strip {
+  position: relative;
+  background: #090c12;
+  border-top: 1px solid rgba(8, 107, 255, 0.2);
+  border-bottom: 1px solid rgba(8, 107, 255, 0.2);
+  padding: 2.5rem 0;
+  z-index: 10;
+}
+
+.stats-counter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.counter-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.counter-value {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 3.2rem);
+  font-weight: 900;
+  font-style: italic;
+  color: #FFFFFF;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.counter-value span {
+  color: var(--color-blue-cyan);
+}
+
+.counter-label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

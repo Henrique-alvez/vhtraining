@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="referrer" content="no-referrer">
+  <title>VH Training Center | Performance, Futebol & Preparação Física</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Centro de excelência em preparação física, reabilitação esportiva e performance no futebol. Treinamento de alto rendimento para atletas.">
+  <meta name="keywords" content="VH Training Center, preparação física, futebol, reabilitação esportiva, avaliação física, atletas alta performance">
+  <meta name="author" content="VH Training Center">
+  <meta name="theme-color" content="#050505">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VH Training Center | Performance que Transforma Atletas">
+  <meta property="og:description" content="Preparação física, reabilitação e evolução dentro e fora de campo.">
+  <meta property="og:image" content="assets/logo.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts: Montserrat & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Unified Premium Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-container">
+      <!-- Logo Oficial VH Training Center -->
+      <a href="#inicio" class="brand-logo-link" aria-label="VH Training Center - Início">
+        <img src="assets/logo.svg" alt="VH Training Center Logo" class="brand-logo-img">
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-desktop" aria-label="Menu principal">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#performance" class="nav-link">Performance</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <!-- Desktop CTA Button -->
+      <div class="header-actions">
+        <button class="btn btn-primary btn-header-cta" data-open-modal="booking">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          Agende sua avaliação
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu móvel">
+    <nav class="mobile-nav-links">
+      <a href="#inicio" class="mobile-nav-link active">Início <span>01</span></a>
+      <a href="#sobre" class="mobile-nav-link">Sobre <span>02</span></a>
+      <a href="#performance" class="mobile-nav-link">Performance <span>03</span></a>
+      <a href="#servicos" class="mobile-nav-link">Serviços <span>04</span></a>
+      <a href="#contato" class="mobile-nav-link">Contato <span>05</span></a>
+    </nav>
+    <button class="btn btn-primary" style="width: 100%; padding: 1.1rem;" data-open-modal="booking">
+      Agende sua avaliação
+    </button>
+  </aside>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero-section" id="inicio">
+    <div class="hero-bg-lights" aria-hidden="true">
+      <div class="hero-light-left"></div>
+      <div class="hero-light-right"></div>
+      <div class="laser-beam laser-beam-1"></div>
+      <div class="laser-beam laser-beam-2"></div>
+    </div>
+
+    <div class="container hero-container">
+      <!-- Left Content -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          <span class="hero-badge-text">Centro de Alta Performance Esportiva</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-title-line"><span class="hero-word">PERFORMANCE</span> <span class="hero-word">QUE</span></span>
+          <span class="hero-title-line"><span class="hero-word highlight-blue glow-shimmer">TRANSFORMA</span></span>
+          <span class="hero-title-line"><span class="hero-word">ATLETAS</span></span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Preparação física, reabilitação e evolução dentro e fora de campo.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-magnetic" data-open-modal="booking">
+            <span>Agende sua avaliação</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+          <a href="#sobre" class="btn btn-secondary btn-magnetic">
+            <span>▶ Conheça mais</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Visual (Athlete in Physical Training on Field) -->
+      <div class="hero-visual">
+        <div class="hero-athlete-wrapper">
+          <div class="hero-athlete-glow" aria-hidden="true"></div>
+          <picture>
+            <source srcset="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=1200&q=85" type="image/jpeg">
+            <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=1200&q=85" 
+                 alt="Jogador de futebol em treino físico e aceleração de alta performance" 
+                 class="hero-athlete-img"
+                 loading="eager"
+                 fetchpriority="high"
+                 referrerpolicy="no-referrer"
+                 crossorigin="anonymous"
+                 onerror="this.onerror=null; this.src='assets/images/hero-player.svg'">
+          </picture>
+
+          <!-- Floating High-Performance Stat Pill -->
+          <div class="hero-stat-pill">
+            <div class="hero-stat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <div>
+              <div class="hero-stat-num">+20 Atletas</div>
+              <div class="hero-stat-label">Alta Performance</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FAIXA DE BENEFÍCIOS
+       ========================================================================== -->
+  <section class="benefits-section" id="performance" aria-label="Destaques">
+    <div class="container">
+      <div class="benefits-flex">
+        <!-- 1. Performance -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 5v14M18 5v14M2 9v6M22 9v6M6 12h12M4 7v10M20 7v10"/>
+            </svg>
+          </div>
+          <span class="benefit-title">Performance</span>
+        </div>
+
+        <!-- 2. Futebol -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" class="anim-soccer-ball">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+              <polygon points="12,7 16,10 14.5,15 9.5,15 8,10" fill="currentColor"/>
+              <line x1="12" y1="2" x2="12" y2="7" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="21.5" y1="8.5" x2="16" y2="10" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="18" y1="19.5" x2="14.5" y2="15" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="6" y1="19.5" x2="9.5" y2="15" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="2.5" y1="8.5" x2="8" y2="10" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <span class="benefit-title">Futebol</span>
+        </div>
+
+        <!-- 3. Preparação Física -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="16" cy="4" r="2" fill="currentColor"/>
+              <path d="M7 21l3-4 3 2 4-7"/>
+              <path d="M5 11l4-2 4 4 4-2"/>
+            </svg>
+          </div>
+          <span class="benefit-title">Preparação Física</span>
+        </div>
+
+        <!-- 4. Reabilitação -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="4" x2="12" y2="20"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <circle cx="12" cy="12" r="9" stroke-width="1.5" opacity="0.4"/>
+            </svg>
+          </div>
+          <span class="benefit-title">Reabilitação</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SEÇÃO SOBRE A VH
+       ========================================================================== -->
+  <section class="about-section section" id="sobre">
+    <div class="about-watermark" aria-hidden="true">VH</div>
+
+    <div class="container about-flex">
+      <!-- Left Visual -->
+      <div class="about-visual">
+        <div class="about-photo-wrapper">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=80" 
+               alt="Atleta em treinamento na VH Training Center" 
+               class="about-main-photo" 
+               loading="lazy"
+               referrerpolicy="no-referrer"
+               crossorigin="anonymous"
+               onerror="this.onerror=null; this.src='assets/images/service-card.svg'">
+        </div>
+        <div class="about-secondary-badge">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=500&q=80" 
+               alt="Exercício de agilidade" 
+               style="width: 100%; height: 100%; object-fit: cover;"
+               loading="lazy"
+               referrerpolicy="no-referrer"
+               crossorigin="anonymous"
+               onerror="this.onerror=null; this.src='assets/images/service-card.svg'">
+        </div>
+      </div>
+
+      <!-- Right Content -->
+      <div class="about-content">
+        <div class="section-tag">SOBRE NÓS</div>
+        <h2 class="about-title">
+          O PRÓXIMO NÍVEL COMEÇA COM <span class="highlight-blue">PREPARAÇÃO</span>
+        </h2>
+        <p class="about-desc">
+          Na VH Training Center, unimos ciência, esporte e dedicação para desenvolver o seu potencial ao máximo. Com um atendimento focado em resultados, oferecemos treinamentos personalizados, reabilitação e suporte completo para atletas de todos os níveis.
+        </p>
+
+        <div class="about-features">
+          <div class="feature-box">
+            <span class="feature-icon-check">✓</span>
+            <div>
+              <div class="feature-text-bold">Metodologia Científica</div>
+              <p style="font-size: 0.76rem; color: #94A3B8;">Protocolos validados para ganho de rendimento real.</p>
+            </div>
+          </div>
+          <div class="feature-box">
+            <span class="feature-icon-check">✓</span>
+            <div>
+              <div class="feature-text-bold">Foco Individualizado</div>
+              <p style="font-size: 0.76rem; color: #94A3B8;">Cada atleta possui um plano sob medida.</p>
+            </div>
+          </div>
+          <div class="feature-box">
+            <span class="feature-icon-check">✓</span>
+            <div>
+              <div class="feature-text-bold">Suporte Completo</div>
+              <p style="font-size: 0.76rem; color: #94A3B8;">Da prevenção de lesões à potência esportiva.</p>
+            </div>
+          </div>
+          <div class="feature-box">
+            <span class="feature-icon-check">✓</span>
+            <div>
+              <div class="feature-text-bold">Evolução Contínua</div>
+              <p style="font-size: 0.76rem; color: #94A3B8;">Acompanhamento e reavaliações periódicas.</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" data-open-modal="booking">
+          <span>Sobre nós</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       INDICADORES DE PERFORMANCE
+       ========================================================================== -->
+  <section class="stats-strip" aria-label="Indicadores">
+    <div class="container">
+      <div class="stats-flex">
+        <div class="stat-item">
+          <div class="stat-num">+<span class="counter" data-target="20">20</span></div>
+          <div class="stat-text">Atletas de Alta Performance</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="counter" data-target="100">100</span>%</div>
+          <div class="stat-text">Planos Personalizados</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="counter" data-target="4">4</span></div>
+          <div class="stat-text">Pilares de Especialização</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="counter" data-target="98">98</span>%</div>
+          <div class="stat-text">Retorno Seguro ao Esporte</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SEÇÃO DE SERVIÇOS
+       ========================================================================== -->
+  <section class="services-section section" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">NOSSOS SERVIÇOS</div>
+        <h2 class="section-title">
+          TREINAMENTO COMPLETO PARA SUA <span class="highlight-blue">EVOLUÇÃO</span>
+        </h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- 1. Preparação Física -->
+        <article class="service-card" data-service="Preparação Física" data-open-modal="booking">
+          <div class="service-card-spotlight" aria-hidden="true"></div>
+          <div class="service-card-bg">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=700&q=80" 
+                 alt="Preparação Física" 
+                 class="service-card-img" 
+                 loading="lazy"
+                 referrerpolicy="no-referrer"
+                 crossorigin="anonymous"
+                 onerror="this.onerror=null; this.src='assets/images/service-card.svg'">
+          </div>
+          <div class="service-card-overlay"></div>
+          <div class="service-card-content">
+            <div class="service-card-header">
+              <div class="service-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M6 5v14M18 5v14M2 9v6M22 9v6M6 12h12"></path>
+                </svg>
+              </div>
+              <h3 class="service-card-title">Preparação Física</h3>
+            </div>
+            <p class="service-card-desc">
+              Força muscular, potência explosiva e condicionamento físico para elevar seu rendimento atlético.
+            </p>
+          </div>
+        </article>
+
+        <!-- 2. Performance no Futebol -->
+        <article class="service-card" data-service="Performance no Futebol" data-open-modal="booking">
+          <div class="service-card-spotlight" aria-hidden="true"></div>
+          <div class="service-card-bg">
+            <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=800&q=80" 
+                 alt="Jogador em treino de performance no futebol em campo de grama" 
+                 class="service-card-img" 
+                 loading="lazy"
+                 referrerpolicy="no-referrer"
+                 crossorigin="anonymous"
+                 onerror="this.onerror=null; this.src='assets/images/service-futebol.svg'">
+          </div>
+          <div class="service-card-overlay"></div>
+          <div class="service-card-content">
+            <div class="service-card-header">
+              <div class="service-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="12,7 16,10 14.5,15 9.5,15 8,10" fill="currentColor"></polygon>
+                </svg>
+              </div>
+              <h3 class="service-card-title">Performance no Futebol</h3>
+            </div>
+            <p class="service-card-desc">
+              Velocidade de reação, aceleração nos gramados, agilidade e potência de chute personalizada.
+            </p>
+          </div>
+        </article>
+
+        <!-- 3. Reabilitação Esportiva -->
+        <article class="service-card" data-service="Reabilitação Esportiva" data-open-modal="booking">
+          <div class="service-card-spotlight" aria-hidden="true"></div>
+          <div class="service-card-bg">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=700&q=80" 
+                 alt="Reabilitação Esportiva" 
+                 class="service-card-img" 
+                 loading="lazy"
+                 referrerpolicy="no-referrer"
+                 crossorigin="anonymous"
+                 onerror="this.onerror=null; this.src='assets/images/service-card.svg'">
+          </div>
+          <div class="service-card-overlay"></div>
+          <div class="service-card-content">
+            <div class="service-card-header">
+              <div class="service-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="12" y1="4" x2="12" y2="20"></line>
+                  <line x1="4" y1="12" x2="20" y2="12"></line>
+                </svg>
+              </div>
+              <h3 class="service-card-title">Reabilitação Esportiva</h3>
+            </div>
+            <p class="service-card-desc">
+              Fisioterapia especializada, prevenção de recidivas e retorno seguro e confiante aos treinos.
+            </p>
+          </div>
+        </article>
+
+        <!-- 4. Avaliação Física -->
+        <article class="service-card" data-service="Avaliação Física" data-open-modal="booking">
+          <div class="service-card-spotlight" aria-hidden="true"></div>
+          <div class="service-card-bg">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=80" 
+                 alt="Avaliação Física" 
+                 class="service-card-img" 
+                 loading="lazy"
+                 referrerpolicy="no-referrer"
+                 crossorigin="anonymous"
+                 onerror="this.onerror=null; this.src='assets/images/service-card.svg'">
+          </div>
+          <div class="service-card-overlay"></div>
+          <div class="service-card-content">
+            <div class="service-card-header">
+              <div class="service-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                </svg>
+              </div>
+              <h3 class="service-card-title">Avaliação Física</h3>
+            </div>
+            <p class="service-card-desc">
+              Testes biomecânicos, análise de potência e assimetrias para guiar um planejamento de treino assertivo.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SEÇÃO NOSSO PROCESSO
+       ========================================================================== -->
+  <section class="process-section section" aria-label="Processo">
+    <div class="container" style="position: relative;">
+      <div class="process-track-line" aria-hidden="true">
+        <div class="process-track-progress" id="processProgress"></div>
+      </div>
+      <div class="section-header">
+        <div class="section-tag">NOSSO PROCESSO</div>
+        <h2 class="section-title">
+          DO PRIMEIRO TREINO AO SEU MELHOR <span class="highlight-blue">RESULTADO</span>
+        </h2>
+      </div>
+
+      <div class="process-flex">
+        <!-- 01 Avaliação -->
+        <div class="process-step">
+          <div class="step-circle">1</div>
+          <div class="step-info">
+            <h3 class="step-name">Avaliação</h3>
+            <p class="step-desc">
+              Entendemos seus objetivos e analisamos seu perfil biomecânico detalhadamente.
+            </p>
+          </div>
+        </div>
+
+        <!-- 02 Planejamento -->
+        <div class="process-step">
+          <div class="step-circle">2</div>
+          <div class="step-info">
+            <h3 class="step-name">Planejamento</h3>
+            <p class="step-desc">
+              Criamos um plano personalizado para sua necessidade e metas esportivas.
+            </p>
+          </div>
+        </div>
+
+        <!-- 03 Evolução -->
+        <div class="process-step">
+          <div class="step-circle">3</div>
+          <div class="step-info">
+            <h3 class="step-name">Evolução</h3>
+            <p class="step-desc">
+              Acompanhamos seu progresso de perto para alcançar o próximo nível com consistência.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SEÇÃO DE DEPOIMENTOS
+       ========================================================================== -->
+  <section class="testimonials-section section" aria-label="Depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">DEPOIMENTOS</div>
+        <h2 class="section-title">
+          RESULTADOS QUE <span class="highlight-blue">INSPIRAM</span>
+        </h2>
+      </div>
+
+      <div class="testimonials-flex">
+        <!-- Left: Dramatic Athlete Photo -->
+        <div class="testimonial-visual">
+          <div class="testimonial-visual-card">
+            <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=900&q=80" 
+                 alt="Atleta em momento de superação" 
+                 class="testimonial-visual-img" 
+                 loading="lazy"
+                 referrerpolicy="no-referrer"
+                 crossorigin="anonymous"
+                 onerror="this.onerror=null; this.src='assets/images/hero-player.svg'">
+          </div>
+        </div>
+
+        <!-- Right: Modern Testimonial Card with Carousel Controls -->
+        <div class="testimonial-carousel-container">
+          <div class="testimonial-card-slide" id="testimonialCard">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote" id="testimonialQuote">
+              "O trabalho desenvolvido na VH Training Center me proporcionou uma evolução física notável dentro de campo. A atenção individualizada aos detalhes e a metodologia aplicada fazem total diferença na minha velocidade e recuperação pós-jogo."
+            </p>
+            <div class="testimonial-author-row">
+              <div class="author-avatar-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="author-name-text" id="testimonialAuthor">Depoimento de atleta</div>
+                <div class="author-tag-text" id="testimonialTag">Performance no Futebol</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-nav-row">
+            <div class="carousel-dots" id="carouselDots">
+              <button class="carousel-dot active" aria-label="Depoimento 1"></button>
+              <button class="carousel-dot" aria-label="Depoimento 2"></button>
+              <button class="carousel-dot" aria-label="Depoimento 3"></button>
+            </div>
+            <div class="carousel-btns">
+              <button class="carousel-arrow-btn" id="prevTestimonial" aria-label="Anterior">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <button class="carousel-arrow-btn" id="nextTestimonial" aria-label="Próximo">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CTA FINAL
+       ========================================================================== -->
+  <section class="final-cta-section" id="contato" aria-label="Contato">
+    <div class="final-cta-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1600&q=80" 
+           alt="Kettlebell e treino funcional" 
+           class="final-cta-img" 
+           loading="lazy"
+           referrerpolicy="no-referrer"
+           crossorigin="anonymous"
+           onerror="this.onerror=null; this.src='assets/images/service-card.svg'">
+      <div class="final-cta-overlay"></div>
+    </div>
+
+    <div class="container">
+      <div class="final-cta-content">
+        <h2 class="final-cta-title">
+          PRONTO PARA <span class="highlight-blue">EVOLUIR?</span>
+        </h2>
+        <p class="final-cta-subtitle">
+          Venha fazer parte da VH Training Center!
+        </p>
+        <button class="btn btn-primary" style="padding: 1.15rem 2.5rem; font-size: 1rem;" data-open-modal="booking">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+          Agende sua avaliação
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       RODAPÉ (FOOTER)
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-flex">
+        <!-- Coluna 1: Logo -->
+        <div class="footer-col-brand">
+          <a href="#inicio" aria-label="VH Training Center - Início">
+            <img src="assets/logo.svg" alt="VH Training Center Logo" class="footer-logo">
+          </a>
+          <p class="footer-brand-desc">
+            Performance que transforma atletas dentro e fora de campo com metodologia de ponta.
+          </p>
+        </div>
+
+        <!-- Coluna 2: Atendimento -->
+        <div class="footer-col-info">
+          <div class="footer-heading">Atendimento</div>
+          <div class="footer-info-row">
+            <svg class="footer-info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Localização em breve</span>
+          </div>
+          <div class="footer-info-row">
+            <svg class="footer-info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span>Horário de atendimento em breve</span>
+          </div>
+        </div>
+
+        <!-- Coluna 3: Navegação -->
+        <nav class="footer-col-nav" aria-label="Links rápidos">
+          <div class="footer-heading">Navegação</div>
+          <a href="#inicio" class="footer-nav-link">Início</a>
+          <a href="#sobre" class="footer-nav-link">Sobre</a>
+          <a href="#performance" class="footer-nav-link">Performance</a>
+          <a href="#servicos" class="footer-nav-link">Serviços</a>
+          <a href="#contato" class="footer-nav-link">Contato</a>
+        </nav>
+
+        <!-- Coluna 4: Redes Sociais -->
+        <div class="footer-col-social">
+          <div class="footer-heading">Siga nossas redes</div>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© 2026 VH Training Center. Todos os direitos reservados.</div>
+        <div>Desenvolvido com alta performance esportiva.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       BOTÃO FLUTUANTE DE WHATSAPP
+       ========================================================================== -->
+  <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20VH%20Training%20Center." 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     class="floating-whatsapp" 
+     aria-label="Fale conosco no WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.78 14.07c-.24.68-1.4 1.3-1.94 1.38-.49.07-1.12.1-3.23-.77-2.7-1.12-4.44-3.87-4.57-4.05-.14-.18-1.09-1.45-1.09-2.76 0-1.32.69-1.96.93-2.22.25-.26.54-.33.72-.33.18 0 .36 0 .52.01.17.01.39-.06.61.46.22.54.77 1.88.84 2.01.07.14.12.3.02.48-.09.18-.14.3-.28.46-.14.16-.3.35-.43.47-.14.13-.29.28-.13.56.16.27.73 1.2 1.56 1.94 1.07.96 1.98 1.26 2.26 1.4.28.14.44.12.61-.07.16-.2.7-0.81.89-1.09.18-.28.37-.24.62-.14.25.09 1.6.76 1.87.9.27.14.45.2.52.32.07.13.07.74-.17 1.42z"/>
+    </svg>
+  </a>
+
+  <!-- ==========================================================================
+       MODAL: AGENDE SUA AVALIAÇÃO
+       ========================================================================== -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-window">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Fechar modal">✕</button>
+      <h3 class="modal-heading" id="modalTitle">AGENDE SUA AVALIAÇÃO</h3>
+      <p class="modal-sub">Preencha seus dados para conectar diretamente com nossa equipe via WhatsApp.</p>
+
+      <form id="bookingForm">
+        <div class="form-field">
+          <label for="athleteName" class="form-label">Nome Completo</label>
+          <input type="text" id="athleteName" class="form-control" placeholder="Seu nome" required>
+        </div>
+
+        <div class="form-field">
+          <label for="athletePhone" class="form-label">WhatsApp / Telefone</label>
+          <input type="tel" id="athletePhone" class="form-control" placeholder="(11) 99999-9999" required>
+        </div>
+
+        <div class="form-field">
+          <label for="serviceSelect" class="form-label">Serviço de Interesse</label>
+          <select id="serviceSelect" class="form-control">
+            <option value="Preparação Física">Preparação Física</option>
+            <option value="Performance no Futebol">Performance no Futebol</option>
+            <option value="Reabilitação Esportiva">Reabilitação Esportiva</option>
+            <option value="Avaliação Física">Avaliação Física</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="preferredPeriod" class="form-label">Melhor Horário para Treinar</label>
+          <select id="preferredPeriod" class="form-control">
+            <option value="Manhã">Manhã</option>
+            <option value="Tarde">Tarde</option>
+            <option value="Noite">Noite</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1.1rem; margin-top: 0.5rem;">
+          Confirmar e Abrir no WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- GSAP & ScrollTrigger High Performance CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+/* ==========================================================================
+   TESTIMONIALS SECTION (SEÇÃO DE DEPOIMENTOS)
+   ========================================================================== */
+
+.testimonials-section {
+  position: relative;
+  background-color: #07090d;
+  padding: clamp(5rem, 8vw, 8.5rem) 0;
+  overflow: hidden;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: clamp(2rem, 4vw, 4.5rem);
+  position: relative;
+  z-index: 2;
+}
+
+/* Dramatic Left Athlete Portrait */
+.testimonial-visual {
+  position: relative;
+}
+
+.testimonial-visual-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(8, 107, 255, 0.3);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.9), 0 0 30px rgba(8, 107, 255, 0.2);
+  height: 480px;
+}
+
+.testimonial-visual-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: grayscale(1) contrast(1.25) brightness(0.9);
+  transition: transform 0.6s ease;
+}
+
+.testimonial-visual-card:hover .testimonial-visual-img {
+  transform: scale(1.03);
+}
+
+/* Blue cinematic duotone lighting overlay */
+.testimonial-visual-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(8, 107, 255, 0.25) 0%, transparent 60%, rgba(5, 5, 5, 0.9) 100%);
+  mix-blend-mode: color-dodge;
+  pointer-events: none;
+}
+
+/* Carousel Container (Right) */
+.testimonial-carousel-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.testimonial-carousel-track-container {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-lg);
+}
+
+.testimonial-track {
+  display: flex;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+/* Testimonial Slide Card */
+.testimonial-card {
+  min-width: 100%;
+  box-sizing: border-box;
+  background: rgba(17, 22, 34, 0.7);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg);
+  padding: clamp(2rem, 4vw, 3rem);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+  position: relative;
+}
+
+.testimonial-card::before {
+  content: "“";
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+  font-family: var(--font-display);
+  font-size: 6rem;
+  line-height: 1;
+  color: rgba(8, 107, 255, 0.15);
+  font-weight: 900;
+  pointer-events: none;
+}
+
+/* Stars Rating */
+.star-rating {
+  display: flex;
+  gap: 4px;
+  color: #00D2FF;
+  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+  filter: drop-shadow(0 0 6px rgba(8, 107, 255, 0.8));
+}
+
+.testimonial-text {
+  font-size: var(--text-base);
+  color: #E2E8F0;
+  line-height: 1.7;
+  font-style: italic;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Author Profile */
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.author-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--color-graphite);
+  border: 2px solid var(--color-blue-electric);
+  box-shadow: 0 0 15px rgba(8, 107, 255, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-blue-cyan);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.author-avatar svg {
+  width: 28px;
+  height: 28px;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.author-name {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.author-tag {
+  font-size: var(--text-xs);
+  color: var(--color-blue-electric);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Controls: Arrows & Dots */
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.carousel-dot.active {
+  width: 28px;
+  border-radius: var(--radius-full);
+  background: var(--color-blue-electric);
+  box-shadow: 0 0 12px var(--color-blue-electric);
+}
+
+.carousel-arrows {
+  display: flex;
+  gap: 12px;
+}
+
+.carousel-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(23, 23, 23, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.carousel-btn:hover {
+  background: var(--color-blue-electric);
+  border-color: var(--color-blue-cyan);
+  box-shadow: 0 0 15px rgba(8, 107, 255, 0.5);
+  transform: scale(1.08);
+}

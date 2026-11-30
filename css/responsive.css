@@ -1,0 +1,388 @@
+/* ==========================================================================
+   RESPONSIVE DESIGN BREAKPOINTS
+   Targeting: 1920px+, 1366px, 1024px, 768px, 430px, 390px, 360px
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   DESKTOP ULTRA-WIDE & 1920px
+   -------------------------------------------------------------------------- */
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1360px;
+  }
+  .hero-section {
+    min-height: 92vh;
+  }
+  .athlete-stage {
+    max-width: 640px;
+    height: 640px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   NOTEBOOK (1366px - 1200px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1366px) {
+  :root {
+    --container-max: 1180px;
+  }
+  .hero-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2.5rem;
+  }
+  .athlete-stage {
+    max-width: 500px;
+    height: 500px;
+  }
+  .services-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+  }
+  .service-card {
+    height: 360px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   NOTEBOOK PEQUENO / LAPTOP (1024px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  :root {
+    --header-height: 76px;
+  }
+  
+  /* Navigation */
+  .nav-desktop {
+    display: none;
+  }
+  .btn-header-cta {
+    display: none;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+
+  /* Hero Section */
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 3rem;
+  }
+  .hero-content {
+    align-items: center;
+    order: 1;
+  }
+  .hero-visual-wrapper {
+    order: 2;
+  }
+  .hero-actions {
+    justify-content: center;
+  }
+  .athlete-stage {
+    max-width: 480px;
+    height: 480px;
+    margin: 0 auto;
+  }
+  .hero-floating-stat {
+    left: 5%;
+    bottom: 5%;
+  }
+
+  /* Benefits */
+  .benefits-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .benefit-item:nth-child(2)::after {
+    display: none;
+  }
+  .benefit-item {
+    padding: 1.5rem 1rem;
+    border-bottom: 1px solid rgba(8, 107, 255, 0.2);
+  }
+
+  /* About Section */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+  .about-visual {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  /* Services Grid */
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  /* Process Timeline */
+  .process-timeline {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .process-timeline::before {
+    display: none;
+  }
+  .step-arrow-connector {
+    display: none;
+  }
+
+  /* Testimonials */
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .testimonial-visual-card {
+    height: 380px;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  /* Footer */
+  .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   TABLET (768px - 900px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .section {
+    padding: 4rem 0;
+  }
+  .hero-title {
+    font-size: clamp(2.4rem, 7vw, 3.8rem);
+  }
+  .hero-subtitle {
+    font-size: 1.05rem;
+  }
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+    max-width: 380px;
+  }
+  .btn-hero-primary, .btn-hero-secondary {
+    width: 100%;
+  }
+  .athlete-stage {
+    max-width: 380px;
+    height: 380px;
+  }
+  .athlete-halo {
+    width: 320px;
+    height: 320px;
+  }
+  .athlete-ring-graphic {
+    width: 340px;
+    height: 340px;
+  }
+
+  .about-main-img {
+    height: 360px;
+  }
+  .about-secondary-badge {
+    width: 150px;
+    height: 140px;
+    bottom: -15px;
+    right: -10px;
+  }
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-counter-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   CELULAR GRANDE (430px) - iPhone Pro Max / Plus, Samsung Ultra
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  :root {
+    --container-padding: 1.25rem;
+    --header-height: 70px;
+  }
+  html, body {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+  .brand-logo-img {
+    height: 38px;
+  }
+  .hero-section {
+    padding-top: calc(var(--header-height) + 1.25rem);
+    padding-bottom: 2.5rem;
+  }
+  .hero-badge {
+    margin-bottom: 1rem;
+    padding: 4px 12px;
+  }
+  .badge-text {
+    font-size: 10px;
+  }
+  .hero-title {
+    font-size: clamp(2rem, 7.5vw, 2.35rem);
+    line-height: 1.05;
+    margin-bottom: 1.25rem;
+    word-break: break-word;
+  }
+    line-height: 1.02;
+    margin-bottom: 1.25rem;
+  }
+  .hero-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.75rem;
+  }
+  .athlete-stage {
+    max-width: 320px;
+    height: 320px;
+  }
+  .hero-floating-stat {
+    position: static;
+    margin-top: 1.25rem;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .benefits-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .benefit-item:not(:last-child)::after {
+    display: none;
+  }
+  .benefit-item {
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+    padding: 1.25rem 0.75rem;
+    border-bottom: 1px solid rgba(8, 107, 255, 0.15);
+  }
+  .benefit-item:nth-child(odd) {
+    border-right: 1px solid rgba(8, 107, 255, 0.15);
+  }
+  .benefit-label {
+    font-size: 0.85rem;
+  }
+  .benefit-icon-box {
+    width: 38px;
+    height: 38px;
+  }
+  .benefit-icon-box svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* Prevent iOS automatic zoom on inputs */
+  .form-input, .form-select, .form-textarea {
+    font-size: 16px !important;
+  }
+
+  .mobile-drawer {
+    height: 100dvh;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  .service-card {
+    height: 340px;
+  }
+
+  .about-main-img {
+    height: 300px;
+  }
+  .about-secondary-badge {
+    display: none;
+  }
+
+  .cta-title {
+    font-size: 2.2rem;
+  }
+  .btn-cta-large {
+    width: 100%;
+  }
+
+  .floating-whatsapp {
+    bottom: 20px;
+    right: 20px;
+    width: 54px;
+    height: 54px;
+  }
+  .floating-whatsapp svg {
+    width: 28px;
+    height: 28px;
+  }
+  .wa-tooltip {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   CELULAR MODERNO (390px) - iPhone 13/14/15/16 Pro
+   -------------------------------------------------------------------------- */
+@media (max-width: 395px) {
+  .hero-title {
+    font-size: 2.15rem;
+  }
+  .section-title {
+    font-size: 1.75rem;
+  }
+  .athlete-stage {
+    max-width: 290px;
+    height: 290px;
+  }
+  .process-step {
+    padding: 1.25rem 1rem;
+    gap: 1rem;
+  }
+  .step-number-badge {
+    width: 44px;
+    height: 44px;
+    font-size: 1rem;
+  }
+  .testimonial-card {
+    padding: 1.5rem 1.25rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   CELULAR PEQUENO (360px) - Galaxy A / Moto G / iPhone SE
+   -------------------------------------------------------------------------- */
+@media (max-width: 365px) {
+  :root {
+    --container-padding: 1rem;
+  }
+  .hero-title {
+    font-size: 1.95rem;
+  }
+  .hero-subtitle {
+    font-size: 0.88rem;
+  }
+  .btn {
+    padding: 0.85rem 1.4rem;
+    font-size: 12px;
+  }
+  .athlete-stage {
+    max-width: 260px;
+    height: 260px;
+  }
+  .counter-value {
+    font-size: 1.75rem;
+  }
+  .counter-label {
+    font-size: 10px;
+  }
+}

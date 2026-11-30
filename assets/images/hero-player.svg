@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="50%" stop-color="#0a1222" />
+      <stop offset="100%" stop-color="#030508" />
+    </linearGradient>
+    <linearGradient id="hpBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" />
+      <stop offset="50%" stop-color="#086BFF" />
+      <stop offset="100%" stop-color="#003BB5" />
+    </linearGradient>
+    <filter id="hpGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" rx="36" fill="url(#hpBg)" />
+  
+  <!-- Stadium Turf Markings -->
+  <ellipse cx="400" cy="740" rx="360" ry="80" fill="none" stroke="rgba(8, 107, 255, 0.25)" stroke-width="2" />
+  <line x1="120" y1="740" x2="680" y2="740" stroke="rgba(0, 210, 255, 0.3)" stroke-width="3" />
+
+  <!-- Speed laser trails -->
+  <line x1="80" y1="280" x2="480" y2="280" stroke="url(#hpBlue)" stroke-width="3" opacity="0.6" filter="url(#hpGlow)" />
+  <line x1="140" y1="420" x2="580" y2="420" stroke="url(#hpBlue)" stroke-width="2.5" opacity="0.8" filter="url(#hpGlow)" />
+  <line x1="60" y1="560" x2="640" y2="560" stroke="url(#hpBlue)" stroke-width="3" opacity="0.5" filter="url(#hpGlow)" />
+
+  <!-- Backlight Halo -->
+  <circle cx="420" cy="380" r="220" fill="radial-gradient(circle, rgba(8,107,255,0.4) 0%, transparent 70%)" />
+
+  <!-- Agility Cones -->
+  <polygon points="220,720 235,660 245,660 260,720" fill="#FF5E00" />
+  <polygon points="560,730 575,670 585,670 600,730" fill="#00D2FF" filter="url(#hpGlow)" />
+
+  <!-- Athletic Sprinter / Footballer Silhouette -->
+  <g transform="translate(240, 140) scale(1.1)" filter="url(#hpGlow)">
+    <!-- Head with athletic forward tilt -->
+    <circle cx="170" cy="70" r="32" fill="#FFFFFF" />
+    <!-- Torso sprinting explosively -->
+    <path d="M 155 105 L 195 105 L 160 240 L 115 230 Z" fill="url(#hpBlue)" />
+    <!-- Lead Leg (Explosive high knee drive forward) -->
+    <path d="M 155 235 L 230 260 L 250 360 L 215 365 L 195 285 L 145 255 Z" fill="#FFFFFF" opacity="0.95" />
+    <!-- Trail Leg (Power extension back) -->
+    <path d="M 120 235 L 70 320 L 20 440 L 45 445 L 95 335 L 135 250 Z" fill="#E2E8F0" opacity="0.85" />
+    <!-- Lead Arm (Driving back) -->
+    <path d="M 185 115 L 240 180 L 260 260 L 235 265 L 220 195 L 175 135 Z" fill="#00D2FF" />
+    <!-- Rear Arm (Pumping forward) -->
+    <path d="M 135 125 L 85 180 L 60 240 L 40 235 L 65 175 L 120 120 Z" fill="#086BFF" />
+    <!-- Cleats / Soccer boot -->
+    <polygon points="245,360 280,375 255,385 240,370" fill="#00D2FF" />
+  </g>
+
+  <!-- Soccer Ball with speed aura -->
+  <g transform="translate(560, 500) scale(0.9)" filter="url(#hpGlow)">
+    <circle cx="40" cy="40" r="36" fill="#FFFFFF" />
+    <polygon points="40,16 58,28 50,48 30,48 22,28" fill="#050811" />
+    <circle cx="40" cy="40" r="36" fill="none" stroke="#00D2FF" stroke-width="3" />
+  </g>
+
+  <!-- Typography badge at bottom -->
+  <text x="400" y="775" font-family="'Montserrat', sans-serif" font-size="16" font-weight="900" letter-spacing="6" fill="#00D2FF" text-anchor="middle">
+    VH TRAINING CENTER • HIGH PERFORMANCE
+  </text>
+</svg>

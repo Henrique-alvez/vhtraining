@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="futBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="60%" stop-color="#0c1629" />
+      <stop offset="100%" stop-color="#030508" />
+    </linearGradient>
+    <linearGradient id="futBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" />
+      <stop offset="60%" stop-color="#086BFF" />
+      <stop offset="100%" stop-color="#003BB5" />
+    </linearGradient>
+    <radialGradient id="futSpot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(8, 107, 255, 0.45)" />
+      <stop offset="100%" stop-color="transparent" />
+    </radialGradient>
+    <filter id="futGlow">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Dark Stadium Turf Background -->
+  <rect width="700" height="480" fill="url(#futBg)" />
+  
+  <!-- Stadium Spotlight Glow -->
+  <circle cx="350" cy="220" r="240" fill="url(#futSpot)" />
+
+  <!-- Field Ground Lines & Turf Perspective -->
+  <ellipse cx="350" cy="440" rx="380" ry="80" fill="none" stroke="rgba(8, 107, 255, 0.3)" stroke-width="2" />
+  <line x1="80" y1="440" x2="620" y2="440" stroke="rgba(0, 210, 255, 0.4)" stroke-width="2.5" />
+
+  <!-- Speed laser streaks -->
+  <line x1="100" y1="160" x2="420" y2="160" stroke="url(#futBlue)" stroke-width="2" opacity="0.6" filter="url(#futGlow)" />
+  <line x1="180" y1="280" x2="560" y2="280" stroke="url(#futBlue)" stroke-width="2.5" opacity="0.7" filter="url(#futGlow)" />
+
+  <!-- Soccer Player Silhouette performing athletic ball strike/control -->
+  <g transform="translate(190, 80) scale(0.95)" filter="url(#futGlow)">
+    <!-- Head -->
+    <circle cx="160" cy="55" r="26" fill="#FFFFFF" />
+    <!-- Torso -->
+    <path d="M 148 85 L 180 85 L 155 195 L 120 190 Z" fill="url(#futBlue)" />
+    <!-- Kicking Leg / Forward stride -->
+    <path d="M 150 190 L 220 215 L 255 290 L 225 295 L 195 235 L 145 205 Z" fill="#FFFFFF" opacity="0.95" />
+    <!-- Plant Leg -->
+    <path d="M 125 190 L 85 260 L 50 350 L 75 355 L 105 275 L 138 200 Z" fill="#CBD5E1" opacity="0.85" />
+    <!-- Arms in dynamic balance -->
+    <path d="M 175 95 L 225 140 L 245 200 L 225 205 L 210 155 L 170 110 Z" fill="#00D2FF" />
+    <path d="M 135 105 L 90 150 L 65 200 L 48 195 L 70 145 L 120 100 Z" fill="#086BFF" />
+    <!-- Cleat striking -->
+    <polygon points="255,290 285,300 265,310 248,298" fill="#00D2FF" />
+  </g>
+
+  <!-- Soccer Ball with speed rotation trails -->
+  <g transform="translate(450, 310)" filter="url(#futGlow)">
+    <circle cx="45" cy="45" r="40" fill="#FFFFFF" />
+    <!-- Pentagon patterns on ball -->
+    <polygon points="45,18 64,32 56,54 34,54 26,32" fill="#0c1629" />
+    <polygon points="45,18 36,5 54,5" fill="#086BFF" />
+    <polygon points="64,32 78,28 82,42" fill="#086BFF" />
+    <polygon points="56,54 68,68 54,76" fill="#086BFF" />
+    <polygon points="34,54 22,68 36,76" fill="#086BFF" />
+    <polygon points="26,32 12,28 8,42" fill="#086BFF" />
+    <!-- Outer Cyan Glow ring -->
+    <circle cx="45" cy="45" r="41" fill="none" stroke="#00D2FF" stroke-width="2.5" />
+    <!-- Motion speed arc -->
+    <path d="M -20,25 C -10,35 10,42 25,43" fill="none" stroke="#00D2FF" stroke-width="3" opacity="0.8" />
+    <path d="M -35,45 C -20,52 0,55 20,53" fill="none" stroke="#086BFF" stroke-width="2" opacity="0.6" />
+  </g>
+
+  <!-- Subtle Label -->
+  <text x="350" y="460" font-family="'Montserrat', sans-serif" font-size="13" font-weight="800" letter-spacing="4" fill="#00D2FF" text-anchor="middle" opacity="0.8">
+    PERFORMANCE NO FUTEBOL
+  </text>
+</svg>
